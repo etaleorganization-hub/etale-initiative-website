@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Etale Initiative | Spokes for All Folks{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-photo"></div><div class="hero-overlay"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow eyebrow-light"><span></span> AN AFRICAN INITIATIVE FOR LEARNING & CONNECTION</div>
+    <h1>Where African curiosity meets <em>new possibility.</em></h1>
+    <p>Etale brings young people closer to knowledge, practical skills and one another — creating more ways to learn, share ideas and shape what comes next.</p>
+    <div class="hero-actions">
+      <a class="button button-yellow" href="{{ url_for('programs') }}">Explore our programs <b>↗</b></a>
+      <a class="text-link text-link-light" href="{{ url_for('about') }}">Discover Etale <span>→</span></a>
+    </div>
+    <div class="hero-note">ETHIOPIA · AFRICA · THE WORLD</div>
+  </div>
+  <div class="hero-caption">Young people. Shared knowledge. A wider horizon.</div>
+</section>
+
+<section class="intro-section wrap section-space">
+  <div class="section-kicker">01 / WHY ETALE</div>
+  <div class="intro-grid">
+    <h2>Talent is everywhere.<br><em>Opportunity should be, too.</em></h2>
+    <div class="intro-copy">
+      <p>Across Africa, young people are asking questions, building ideas and imagining different futures. But access to learning opportunities beyond the classroom can still depend on a person's location or circumstances.</p>
+      <p>Etale was created to help close that gap. We make space for accessible learning, encourage young people to explore emerging fields, and connect learners through shared interests and ambition.</p>
+      <a class="arrow-link" href="{{ url_for('about') }}">Read our story <span>↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="image-band">
+  <div class="image-band-photo"></div>
+  <div class="image-band-copy">
+    <div class="eyebrow eyebrow-light"><span></span> LEARNING WITHOUT BORDERS</div>
+    <h2>Different places.<br>Shared possibilities.</h2>
+    <p>We believe that a learner in Addis Ababa should be able to explore ideas alongside a learner in Accra, Nairobi, Dakar or elsewhere. Knowledge travels further when people can share it.</p>
+    <a class="button button-outline-light" href="{{ url_for('programs') }}">Find your starting point <b>↗</b></a>
+  </div>
+</section>
+
+<section class="program-preview section-space">
+  <div class="wrap">
+    <div class="program-heading">
+      <div><div class="section-kicker">02 / LEARN WITH ETALE</div><h2>Start with a question.<br><em>Leave with new skills.</em></h2></div>
+      <a class="arrow-link" href="{{ url_for('programs') }}">All programs <span>↗</span></a>
+    </div>
+    <article class="featured-course">
+      <div class="featured-course-photo"></div>
+      <div class="featured-course-copy">
+        <div class="course-meta"><span>COURSE 001</span><span>FREE · ONLINE · SELF-PACED</span></div>
+        <h3>AI Literacy<br><em>for African Students</em></h3>
+        <p>A beginner-friendly introduction to artificial intelligence for secondary school students and curious learners. Understand the ideas behind AI, explore how it is used, and learn to approach it thoughtfully — no programming experience needed.</p>
+        <div class="course-facts"><span>14 days</span><span>Grades 9–12</span><span>PDF lessons + assessments</span></div>
+        <a class="button button-blue" href="{{ url_for('programs') }}">View course details <b>↗</b></a>
+      </div>
+    </article>
+    <div class="coming-row"><span class="coming-mark">+</span><div><strong>More learning opportunities are on the way.</strong><p>New programs will be announced as they are ready. Follow Etale to hear what comes next.</p></div><a href="https://www.linkedin.com/company/etale-initative/" target="_blank" rel="noopener">Follow updates ↗</a></div>
+  </div>
+</section>
+
+<section class="values-section">
+  <div class="wrap">
+    <div class="section-kicker section-kicker-light">03 / WHAT GUIDES US</div>
+    <h2>Learning is the beginning.<br><em>What we do with it matters.</em></h2>
+    <div class="values-grid">
+      <article><span>01</span><h3>Access</h3><p>Learning should be welcoming and reachable, including for people who have limited access to traditional opportunities.</p></article>
+      <article><span>02</span><h3>Curiosity</h3><p>We encourage questions, exploration and the confidence to approach subjects that may feel unfamiliar at first.</p></article>
+      <article><span>03</span><h3>Connection</h3><p>We bring learners together to exchange perspectives, support one another and learn beyond borders.</p></article>
+      <article><span>04</span><h3>Purpose</h3><p>Knowledge becomes powerful when people can use it to think critically and contribute to their communities.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="founder-strip">
+  <div class="founder-strip-photo"></div>
+  <div class="founder-strip-copy">
+    <div class="eyebrow eyebrow-light"><span></span> A MESSAGE FROM THE FOUNDER</div>
+    <h2>“I started Etale because I believe opportunity should travel further.”</h2>
+    <p>Etale is a young initiative with an ambitious purpose: to make learning more accessible and help African learners connect through knowledge, ideas and possibility.</p>
+    <a class="text-link text-link-light" href="{{ url_for('founder') }}">Meet the founder <span>↗</span></a>
+  </div>
+</section>
+
+<section class="closing-cta wrap">
+  <div><div class="section-kicker">BE PART OF THE JOURNEY</div><h2>There is room for more voices<br>in the future we build.</h2><p>Whether you are a learner, educator, partner or supporter, we would be glad to connect.</p></div>
+  <a class="button button-yellow" href="{{ url_for('contact') }}">Get in touch <b>↗</b></a>
+</section>
+{% endblock %}
